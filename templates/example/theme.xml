@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<theme scriptType="shop" scriptMajorVersion="2" themeType="pc">
+    <general>
+        <author>ReadyScript lab.</author>
+        <name>Тестовая тема оформления</name>
+        <description>Создана для статьи о создании собственной темы</description>
+        <version>2.0.0.0</version>
+    </general>
+    <shades>
+        <shade>
+            <id>black</id>
+            <title>Черная</title>                
+            <color>#000000</color>
+        </shade>
+        <shade>
+            <id>green</id>
+            <title>Зеленая</title>                
+            <color>#00FF00</color>
+        </shade>        
+    </shades>
+</theme>

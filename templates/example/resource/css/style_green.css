@@ -1,0 +1,15 @@
+.body,
+.productList ul li,
+.product .mainImage,
+footer {
+    border-color: green;
+}
+
+.product .cost,
+.topMenu {
+    background: green;
+}
+
+a {
+    color: green;
+}
